@@ -1,4 +1,4 @@
-const CACHE = 'jet-arena-v3';
+const CACHE = 'jet-arena-v1';
 const FILES = ['/Jet-Arena/', '/Jet-Arena/index.html', '/Jet-Arena/manifest.json', '/Jet-Arena/icon-192.png'];
 
 self.addEventListener('install', e => {
